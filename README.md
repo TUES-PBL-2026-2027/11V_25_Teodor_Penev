@@ -26,8 +26,8 @@ Logik е уеб игра с логическа задача за всеки де
 Нужни са JDK 21 или по-нова версия и Docker Desktop.
 
 ```powershell
-docker compose up -d
+docker compose up -d --wait
 .\mvnw.cmd spring-boot:run
 ```
 
-Сървърът стартира на `http://localhost:8080`. API и връзката към базата ще бъдат добавени в следващите стъпки.
+Сървърът стартира на `http://localhost:8080`. При стартиране таблиците се създават автоматично. Настройките за връзката могат да се зададат с `DB_URL`, `DB_USERNAME` и `DB_PASSWORD`.
