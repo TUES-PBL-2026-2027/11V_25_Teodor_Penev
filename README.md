@@ -31,3 +31,4 @@ docker compose up -d --wait
 ```
 
 Сървърът стартира на `http://localhost:8080`. При стартиране таблиците се създават автоматично. Настройките за връзката могат да се зададат с `DB_URL`, `DB_USERNAME` и `DB_PASSWORD`.
+Локалната PostgreSQL база е достъпна на `localhost:5433`.
